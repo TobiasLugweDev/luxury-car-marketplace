@@ -1,0 +1,3 @@
+@import url("base.css");
+/* Dedicated page stylesheet for bmw; shared responsive design is in base.css. */
+.page-bmw .pagehero{background:radial-gradient(ellipse at 85% 0%,#caa45d24,transparent 48%),#0b1015;}
